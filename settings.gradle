@@ -1,0 +1,9 @@
+rootProject.name = 'mes-control-tower'
+
+include 'common-lib'
+include 'eureka-server'
+include 'api-gateway'
+include 'auth-service'
+include 'digital-factory-service'
+include 'logistics-service'
+include 'warehouse-service'
